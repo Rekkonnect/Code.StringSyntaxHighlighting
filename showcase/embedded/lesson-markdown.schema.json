@@ -1,0 +1,32 @@
+{
+  "title": "fixture: lesson.yaml with markdown declared",
+  "type": "object",
+  "properties": {
+    "quiz": {
+      "type": "object",
+      "properties": {
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "question_text": { "type": "string" },
+              "answers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": { "type": "string" },
+                    "text": { "type": "string", "contentMediaType": "text/markdown" },
+                    "is_correct": { "type": "boolean" },
+                    "explanation": { "type": "string", "contentMediaType": "text/markdown" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+#:schema ../quiz.schema.json
+title = "Roslyn essentials"
+instructions = """
+# Roslyn Essentials
+
+Roslyn is **The .NET Compiler Platform**. Read the
+[Roslyn SDK documentation](https://learn.microsoft.com/dotnet/csharp/roslyn-sdk/).
+
+- **Analyzers** report diagnostics while you type.
+- **Code fixes** rewrite code through a `WorkspaceEdit`.
+"""
+
+[[questions]]
+prompt = "Which service rewrites code in *response* to a diagnostic?"
+answer = "Code fixes"
+
+[[questions]]
+prompt = "Name the layer that adds code during **compilation**."
+answer = "Source generators"

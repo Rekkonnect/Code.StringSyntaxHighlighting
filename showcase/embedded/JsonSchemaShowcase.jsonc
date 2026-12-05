@@ -1,0 +1,12 @@
+{
+  // JSONC documents use the same schema path as JSON.
+  "$schema": "../quiz.schema.json",
+  "title": "JSONC fixture",
+  "instructions": "# JSONC fixture\n\n**Read** the [documentation](https://example.com).",
+  "questions": [
+    {
+      "prompt": "Does *JSONC* work?",
+      "answer": "yes"
+    }
+  ]
+}

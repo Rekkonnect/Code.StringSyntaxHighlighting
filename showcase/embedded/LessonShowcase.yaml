@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=./lesson-markdown.schema.json
+
+key: lowering-01 # permanent identity: never change after release
+name: Lowering
+lesson_type: Quiz
+quiz:
+  passing_score: 80
+  difficulty: Intermediate
+  show_correct_answers: true
+  questions:
+  - id: lowering-purpose
+    question_text: What does lowering do in the compilation pipeline?
+    question_type: SingleChoice
+    answers:
+    - id: rewrite-simpler
+      text: It rewrites the bound tree of high-level constructs into **simpler equivalent forms** that IL can express.
+      is_correct: true
+      explanation: Lowering runs after binding and before IL is emitted. It turns constructs such as `foreach`, `await`, and lambdas into simpler code that can be expressed in IL.
+    - id: native
+      text: It turns IL into native machine code for the running CPU.
+      is_correct: false
+      explanation: That is the JIT's job at run time. Lowering works on Roslyn's **bound tree**, before any IL exists.
+    - id: parse
+      text: It turns source text into syntax trees.
+      is_correct: false
+      explanation: Parsing happens first and produces syntax trees. Lowering works on the bound tree produced by binding.
+  - id: lowering-examples
+    question_text: Which of these does lowering rewrite before IL is emitted?
+    question_type: MultipleChoice
+    answers:
+    - id: foreach-await
+      text: "`foreach` loops and `await` expressions."
+      is_correct: true
+      explanation: "`foreach` becomes enumerator calls and a loop; `await` becomes a state machine."
+    - id: captured-lambdas
+      text: Lambdas that capture local variables.
+      is_correct: true
+      explanation: Lambdas that capture variables get **closure types**.
+    - id: jit-inlining
+      text: The JIT's decision to inline a small method.
+      is_correct: false
+      explanation: Inlining is a JIT optimization applied at run time, after IL exists.

@@ -1,0 +1,222 @@
+{
+  "name": "string-syntax-colorizer",
+  "displayName": "StringSyntax Colorizer",
+  "description": "Embedded syntax highlighting for Java, Kotlin, Python, Ruby, JavaScript, TypeScript, Go, Rust and Elixir strings, C# [StringSyntax], Markdown fences, and schema-declared YAML, JSON and TOML. Free, MIT, no telemetry.",
+  "version": "1.0.0",
+  "publisher": "Rekkonnect",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#1e1e1e",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "csharp",
+    "c#",
+    "dotnet",
+    "syntax highlighting",
+    "embedded languages",
+    "markdown",
+    "yaml",
+    "toml",
+    "xml",
+    "html",
+    "latex",
+    "toon",
+    "graphql",
+    "codeql",
+    "sql",
+    "css",
+    "json",
+    "xpath",
+    "xquery",
+    "xaml",
+    "sparql",
+    "kql",
+    "promql",
+    "jsonpointer",
+    "jsonpath",
+    "java",
+    "kotlin",
+    "python",
+    "ruby",
+    "javascript",
+    "typescript",
+    "go",
+    "rust",
+    "elixir",
+    "stringsyntax",
+    "roslyn",
+    "tree-sitter",
+    "c# dev kit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rekkonnect/Code.StringSyntaxHighlighting.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rekkonnect/Code.StringSyntaxHighlighting/issues"
+  },
+  "homepage": "https://github.com/Rekkonnect/Code.StringSyntaxHighlighting#readme",
+  "extensionKind": [
+    "workspace"
+  ],
+  "activationEvents": [
+    "onLanguage:csharp",
+    "onLanguage:yaml",
+    "onLanguage:json",
+    "onLanguage:jsonc",
+    "onLanguage:toml",
+    "onLanguage:java",
+    "onLanguage:kotlin",
+    "onLanguage:python",
+    "onLanguage:ruby",
+    "onLanguage:javascript",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescript",
+    "onLanguage:typescriptreact",
+    "onLanguage:go",
+    "onLanguage:rust",
+    "onLanguage:elixir",
+    "onLanguage:plaintext",
+    "workspaceContains:**/*.kt",
+    "workspaceContains:**/*.ex",
+    "workspaceContains:**/*.exs",
+    "workspaceContains:**/*.java",
+    "workspaceContains:**/*.py",
+    "workspaceContains:**/*.rb",
+    "workspaceContains:**/*.js",
+    "workspaceContains:**/*.jsx",
+    "workspaceContains:**/*.ts",
+    "workspaceContains:**/*.tsx",
+    "workspaceContains:**/*.go",
+    "workspaceContains:**/*.rs",
+    "onCommand:stringSyntaxColorizer.toggle",
+    "onCommand:stringSyntaxColorizer.refresh",
+    "onCommand:stringSyntaxColorizer.inspectAtCursor",
+    "onCommand:stringSyntaxColorizer.clearCache"
+  ],
+  "main": "./out/src/extension.js",
+  "contributes": {
+    "configurationDefaults": {
+      "[csharp]": {
+        "editor.inlayHints.padding": true
+      },
+      "[yaml]": {
+        "editor.inlayHints.padding": true
+      }
+    },
+    "commands": [
+      {
+        "command": "stringSyntaxColorizer.toggle",
+        "title": "StringSyntax Colorizer: Toggle Highlighting"
+      },
+      {
+        "command": "stringSyntaxColorizer.refresh",
+        "title": "StringSyntax Colorizer: Refresh"
+      },
+      {
+        "command": "stringSyntaxColorizer.inspectAtCursor",
+        "title": "StringSyntax Colorizer: Inspect String at Cursor"
+      },
+      {
+        "command": "stringSyntaxColorizer.clearCache",
+        "title": "StringSyntax Colorizer: Clear Resolution Cache"
+      }
+    ],
+    "configuration": {
+      "title": "StringSyntax Colorizer",
+      "properties": {
+        "stringSyntaxColorizer.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Colorize supported embedded syntaxes inside annotated string literals."
+        },
+        "stringSyntaxColorizer.enabledSyntaxes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Syntax ids or aliases to colorize, for example markdown, yaml, sql or csharp. Leave empty to colorize every supported syntax. The full list is in the README."
+        },
+        "stringSyntaxColorizer.useLanguageServer": {
+          "type": "boolean",
+          "default": true,
+          "description": "Resolve the assigned symbol through the C# language server (Go to Definition) before reading its [StringSyntax] attribute. This reuses the C# Dev Kit compilation and does not create a second one. When disabled, only /*lang=...*/ comments are honored."
+        },
+        "stringSyntaxColorizer.honorLangComments": {
+          "type": "boolean",
+          "default": true,
+          "description": "Also colorize a literal immediately preceded by a /*lang=...*/ comment, the convention Roslyn uses for its built-in embedded languages."
+        },
+        "stringSyntaxColorizer.interpolatedStrings": {
+          "type": "boolean",
+          "default": true,
+          "description": "Colorize the literal text of interpolated strings. Interpolation holes keep their normal C# highlighting."
+        },
+        "stringSyntaxColorizer.yamlSchemaStrings": {
+          "type": "boolean",
+          "default": true,
+          "description": "Colorize YAML string values whose JSON schema explicitly denotes an embedded language with \"contentMediaType\" (for example \"text/markdown\") or with a \"format\" naming a supported syntax. The schema is the one the Red Hat YAML extension associates with the file; it requires that extension."
+        },
+        "stringSyntaxColorizer.inferFromCallSites": {
+          "type": "boolean",
+          "default": true,
+          "description": "Assume a language for a string passed to a known callee (for example a JDBC or database/sql query method). A call site is only used when the string passes the target's content gate, so an interpolated string or a statement that is clearly not a query is left alone."
+        },
+        "stringSyntaxColorizer.jsonSchemaStrings": {
+          "type": "boolean",
+          "default": true,
+          "description": "Colorize JSON string values whose JSON schema explicitly denotes an embedded language with \"contentMediaType\" (for example \"text/markdown\") or with a \"format\" naming a supported syntax. The schema comes from the file's \"$schema\" or the \"json.schemas\" setting."
+        },
+        "stringSyntaxColorizer.tomlSchemaStrings": {
+          "type": "boolean",
+          "default": true,
+          "description": "Colorize TOML string values whose schema denotes an embedded language, using a \"#:schema <url>\" comment or the \"evenBetterToml.schema.associations\" setting."
+        },
+        "stringSyntaxColorizer.maxLiteralLength": {
+          "type": "number",
+          "default": 200000,
+          "description": "Skip individual string literals longer than this many characters."
+        },
+        "stringSyntaxColorizer.showSyntaxHint": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a native inlay hint with the highlighted syntax name after the opening delimiter of multi-line string literals. Inlay hints are virtual text and never modify the source; this also respects editor.inlayHints.enabled."
+        },
+        "stringSyntaxColorizer.debug": {
+          "type": "boolean",
+          "default": false,
+          "description": "Write analysis and symbol-resolution details to the 'StringSyntax Colorizer' output channel."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run clean && npm run compile",
+    "clean": "node -e \"require('fs').rmSync('out',{recursive:true,force:true})\"",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "npm run clean && npm run compile && node scripts/run-tests.mjs",
+    "test:integration": "npm run clean && npm run compile && node out/test/integration/runTest.js",
+    "package": "vsce package --no-dependencies",
+    "version:patch": "npm version patch --no-git-tag-version",
+    "deploy": "pwsh -NoProfile -File scripts/deploy.ps1",
+    "screenshots": "pwsh -NoProfile -File scripts/capture-screenshots.ps1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/test-electron": "^2.4.1",
+    "@vscode/vsce": "^3.2.1",
+    "typescript": "^5.7.2"
+  }
+}

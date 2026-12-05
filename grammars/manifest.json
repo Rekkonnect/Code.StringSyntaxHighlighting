@@ -1,0 +1,182 @@
+[
+  {
+    "id": "java",
+    "file": "grammars/java.wasm",
+    "bytes": 414641,
+    "sha256": "4fdeac4ca6ca089f06c6f7e562abcac1733cd465728cc7031ebb73c2019122c4",
+    "source": "tree-sitter-java@0.23.5",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "python",
+    "file": "grammars/python.wasm",
+    "bytes": 457883,
+    "sha256": "16108b50df4ee9a30168794252ab55e7c93bfc5765d7fa0aa3e335752c515f47",
+    "source": "tree-sitter-python@0.25.0",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "ruby",
+    "file": "grammars/ruby.wasm",
+    "bytes": 2106352,
+    "sha256": "09a96427d7c72f0613ed470cd9812223fc4a91d6a9c025c0235cc6bd59ff96f4",
+    "source": "tree-sitter-ruby@0.23.1",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "javascript",
+    "file": "grammars/javascript.wasm",
+    "bytes": 411770,
+    "sha256": "5fb488d0cabb4775a594bab85682de5ad6ce83c0d6ac997a9f82dd084d571240",
+    "source": "tree-sitter-javascript@0.25.0",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "typescript",
+    "file": "grammars/typescript.wasm",
+    "bytes": 1413849,
+    "sha256": "778025db5a8be0e70f8ccc3671e486dfeddd048c25d9e8a70c26de2e1bf6f97d",
+    "source": "tree-sitter-typescript@0.23.2",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "tsx",
+    "file": "grammars/tsx.wasm",
+    "bytes": 1445638,
+    "sha256": "79e5da75ea62855a0cd67177685f0164eac87d5f630b3cbe1e0a099751ad30f8",
+    "source": "tree-sitter-typescript@0.23.2",
+    "license": "MIT",
+    "highlights": false
+  },
+  {
+    "id": "go",
+    "file": "grammars/go.wasm",
+    "bytes": 217182,
+    "sha256": "9504573f352b20be7f2f1911754d710622aedc15afff16d5ed8fb5645681aee7",
+    "source": "tree-sitter-go@0.25.0",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "rust",
+    "file": "grammars/rust.wasm",
+    "bytes": 1102547,
+    "sha256": "f65f354215611fd94ad34134b3427eb3d58cbb745df7b6509ba722184db73d57",
+    "source": "tree-sitter-rust@0.24.0",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "elixir",
+    "file": "grammars/elixir.wasm",
+    "bytes": 1412267,
+    "sha256": "ed99093c548c12d43f7e337fd3440e9e2daa2ec671a5e29aadb6c6dcb2232a62",
+    "source": "tree-sitter-elixir@0.3.5",
+    "license": "Apache-2.0",
+    "highlights": true
+  },
+  {
+    "id": "css",
+    "file": "grammars/css.wasm",
+    "bytes": 128668,
+    "sha256": "8a23977fe271357cce6f254ef88c9bebf3854602d8046605aef6a45c02135c59",
+    "source": "tree-sitter-css@0.25.0",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "json",
+    "file": "grammars/json.wasm",
+    "bytes": 5596,
+    "sha256": "d2119fb98d5912719b13f9458574f8608d2d29dfbe45f6be1f860ea1fe2a2405",
+    "source": "tree-sitter-json@0.24.8",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "kotlin",
+    "file": "grammars/kotlin.wasm",
+    "bytes": 6012739,
+    "sha256": "836ee543d957736cba0ea5dff08cf9be57a8520d201aba88e91f5f30586790b4",
+    "source": "fwcd/tree-sitter-kotlin @ 7719bd3b91ce55e00bfc067c8c6ec9993e2da210 (built with tree-sitter-cli 0.27.1)",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "kql",
+    "file": "grammars/kql.wasm",
+    "bytes": 66065,
+    "sha256": "e0d2ddb7b714074f7e1f3cadc46b537c554c00b77be1b2b909e4334a6870da70",
+    "source": "Willem-J-an/tree-sitter-kusto @ 8353a1296607d6ba33db7c7e312226e5fc83e8ce (built with tree-sitter-cli 0.27.1)",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "promql",
+    "file": "grammars/promql.wasm",
+    "bytes": 26027,
+    "sha256": "f4adb25ce2c823577a120f93eaf8247be09b1064f0f21b45f3ac811662d4c87a",
+    "source": "MichaHoffmann/tree-sitter-promql @ 77625d78eebc3ffc44d114a07b2f348dff3061b0 (built with tree-sitter-cli 0.27.1)",
+    "license": "Apache-2.0",
+    "highlights": false
+  },
+  {
+    "id": "sparql",
+    "file": "grammars/sparql.wasm",
+    "bytes": 275440,
+    "sha256": "af5e7e8538a9f9ef57ff2712515dfd6d285d4e47b97c20959bdf2d2833bfa009",
+    "source": "GordianDziwis/tree-sitter-sparql @ 1ef52d35a73a2a5f2e433ecfd1c751c1360a923b (built with tree-sitter-cli 0.27.1)",
+    "license": "MIT",
+    "highlights": false
+  },
+  {
+    "id": "xml",
+    "file": "grammars/xml.wasm",
+    "bytes": 47370,
+    "sha256": "cca6befa0aaa6e4728369849755c19bf34d04c7d9537c301e8142a5e93414e40",
+    "source": "tree-sitter-grammars/tree-sitter-xml @ 5000ae8f22d11fbe93939b05c1e37cf21117162d (xml/ subdirectory, built with tree-sitter-cli 0.27.1)",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "xpath",
+    "file": "grammars/xpath.wasm",
+    "bytes": 787160,
+    "sha256": "acafff9eb1a47f93a248bf261e08940e0787f340ab2e552465ee65d6d87b89dd",
+    "source": "eyelidlessness/tree-sitter-xpath @ 95d4f6b66bee7b7726c9122da5ce4477d1e8bc51 (built from source; repository license applies, npm package metadata says MIT)",
+    "license": "Apache-2.0",
+    "highlights": true
+  },
+  {
+    "id": "xquery",
+    "file": "grammars/xquery.wasm",
+    "bytes": 1005100,
+    "sha256": "667b526a8f2d95e529f4cf64710dcfcf50c1c70a88b2e7bccfd33f0dbc282a4d",
+    "source": "tree-sitter-xquery@0.1.2 (npm package, prebuilt wasm)",
+    "license": "MIT",
+    "highlights": true
+  },
+  {
+    "id": "toml",
+    "file": "grammars/toml.wasm",
+    "bytes": 24598,
+    "sha256": "55ab2ef728c45fbd9d5f7fb6327f9706456641010c15200885fad632c7ba8b33",
+    "source": "tree-sitter-toml@0.5.1 (npm package, built with tree-sitter-cli 0.27.1)",
+    "license": "MIT",
+    "highlights": false
+  },
+  {
+    "id": "csharp",
+    "file": "grammars/csharp.wasm",
+    "bytes": 5350581,
+    "sha256": "6f69e1cae44e1c32c1eccc170dc5a9778fb94ff716f71113fe1f8c4299aa2f40",
+    "source": "tree-sitter-c-sharp@0.23.5",
+    "license": "MIT",
+    "highlights": true
+  }
+]

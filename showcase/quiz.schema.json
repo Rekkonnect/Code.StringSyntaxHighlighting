@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Quiz",
+  "type": "object",
+  "required": ["title", "questions"],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "instructions": {
+      "type": "string",
+      "description": "Shown above the first question.",
+      "contentMediaType": "text/markdown"
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["prompt", "answer"],
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "contentMediaType": "text/markdown"
+          },
+          "answer": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
