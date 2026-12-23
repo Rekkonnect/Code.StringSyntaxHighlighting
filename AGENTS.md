@@ -13,8 +13,9 @@ During work, add the change to `CHANGELOG.md` under `## Unreleased`. At release
 time, move those entries under the new version and run the matching
 `npm version <major|minor|patch> --no-git-tag-version` command.
 
-Do not publish to the Marketplace as part of a routine improvement session.
-Publishing is an explicit maintainer decision; see `RELEASING.md`.
+Do not publish to either registry (VS Code Marketplace or Open VSX) as part of
+a routine improvement session. Publishing is an explicit maintainer decision;
+see `RELEASING.md` for the full release checklist.
 
 ## Visual changes
 

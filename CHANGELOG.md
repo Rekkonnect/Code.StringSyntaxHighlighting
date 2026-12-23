@@ -5,7 +5,11 @@ follows semantic versioning after 1.0.0.
 
 ## Unreleased
 
-## 1.0.0 — first public release
+- Documented the full per-release procedure for updating both registries
+  (VS Code Marketplace and Open VSX), including Trusted Publishing setup,
+  manual/token fallbacks, verification and optional distribution channels.
+
+## 1.0.0 - first public release
 
 The first public, MIT-licensed release. Free, no telemetry, no account.
 

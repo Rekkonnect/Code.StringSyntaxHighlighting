@@ -98,5 +98,5 @@ one. "Add language X" without a use case or a grammar is hard to act on.
 
 ## Release
 
-Maintainers follow [`RELEASING.md`](RELEASING.md). Do not publish to the
-Marketplace from a pull request.
+Maintainers follow [`RELEASING.md`](RELEASING.md). Do not publish to VS Code
+Marketplace or Open VSX from a pull request.
